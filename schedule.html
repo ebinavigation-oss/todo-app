@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule View - Stunning ToDo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- PWA & iOS Support -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0d0f1a">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="ToDo">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Feather Icons for modern lightweight icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="schedule-body">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav class="app-nav">
+        <a href="index.html" class="nav-link"><i data-feather="list"></i> Task View</a>
+    </nav>
+
+    <main class="schedule-container">
+        <!-- Left Pane: Task List -->
+        <section class="schedule-list-pane">
+            <header class="pane-header">
+                <h2>Upcoming Tasks<span>.</span></h2>
+            </header>
+            <ul id="scheduleList" class="todo-list">
+                <!-- Sorted list items will be injected here via JS -->
+            </ul>
+        </section>
+
+        <!-- Right Pane: Calendar -->
+        <section class="schedule-calendar-pane">
+            <header class="calendar-header">
+                <button id="prevMonth" class="icon-btn"><i data-feather="chevron-left"></i></button>
+                <h2 id="currentMonthDisplay">Month Year</h2>
+                <button id="nextMonth" class="icon-btn"><i data-feather="chevron-right"></i></button>
+            </header>
+
+            <div class="calendar-days-header">
+                <div>Sun</div>
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+            </div>
+
+            <div id="calendarGrid" class="calendar-grid">
+                <!-- Calendar days will be injected here via JS -->
+            </div>
+        </section>
+    </main>
+
+    <script src="schedule.js"></script>
+</body>
+
+</html>

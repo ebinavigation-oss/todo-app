@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stunning ToDo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- PWA & iOS Support -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0d0f1a">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="ToDo">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Feather Icons for modern lightweight icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav class="app-nav">
+        <a href="schedule.html" class="nav-link"><i data-feather="calendar"></i> Schedule View</a>
+    </nav>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Tasks<span>.</span></h1>
+            <p id="dateDisplay" class="date-display">Today</p>
+        </header>
+
+        <form id="todoForm" class="todo-form">
+            <div class="input-wrapper">
+                <input type="text" id="todoInput" placeholder="What needs to be done?" autocomplete="off" required />
+            </div>
+            <div class="date-row">
+                <div class="date-group">
+                    <label for="startDate">Start Date</label>
+                    <input type="date" id="startDate" required />
+                </div>
+                <div class="date-group">
+                    <label for="endDate">End Date</label>
+                    <input type="date" id="endDate" required />
+                </div>
+                <button type="submit" class="add-btn" aria-label="Add Task">
+                    <i data-feather="plus"></i>
+                </button>
+            </div>
+        </form>
+
+        <div class="filter-controls">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="todoList" class="todo-list">
+            <!-- List items will be injected here via JS -->
+        </ul>
+
+        <div class="app-footer">
+            <span id="itemsLeft">0 items left</span>
+            <button id="clearCompleted" class="clear-btn">Clear completed</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
