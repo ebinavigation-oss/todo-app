@@ -524,6 +524,12 @@ body {
     background: rgba(239, 68, 68, 0.05);
 }
 
+.deadline-urgent {
+    border-left: 4px solid #f97316;
+    /* Orange */
+    background: rgba(249, 115, 22, 0.05);
+}
+
 .deadline-warning {
     border-left: 4px solid #f59e0b;
     /* Yellow/Amber */
@@ -641,8 +647,16 @@ body {
     border: none;
 }
 
+.task-pill.deadline-urgent {
+    background: #f97316;
+    /* Orange */
+    color: white;
+    border: none;
+}
+
 .task-pill.deadline-warning {
     background: #f59e0b;
+    /* Yellow/Amber */
     color: white;
     border: none;
 }
